@@ -1,0 +1,20 @@
+[
+  {
+    "id": "game-01",
+    "title": "小比的記憶花園",
+    "subtitle": "Somo’s Memory Garden",
+    "cover": "assets/images/games/memory-garden-cover.png",
+    "url": "https://somomi68.github.io/somo-interactive-webpage/",
+    "controlsHint": "⌨️ 電腦請用方向鍵 ↑ ↓ ← → ｜ 📱 手機可用右下角方向鍵",
+    "description": "跟著灰白小兔子的腳步漫遊像素花園，踩踏地圖上 10 個記憶物品解鎖專屬故事與照片影片，同時小心避開巡邏的柴犬！"
+  },
+  {
+    "id": "game-02",
+    "title": "接水果大作戰",
+    "subtitle": "Somo’s Fruit Catcher",
+    "cover": "assets/images/games/fruit-catcher-cover.png",
+    "url": "https://somomi68.github.io/somos-fruit-catcher/",
+    "controlsHint": "🖱️ 滑鼠左右移動（或 ← → / A D）｜ 📱 手機左右滑動拖曳",
+    "description": "小比背著木籃來到陽光果園！接住蘋果、西瓜與雙倍分數的櫻桃 🍒，避開扣分水果，千萬別碰到葡萄和榴槤喔！"
+  }
+]

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>說個故事 ｜ 灰白兔子 The Grey & White Bunny</title>
+  <meta name="description" content="記錄相伴的每段回憶。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/images/profile/avatar.jpg" type="image/jpeg">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/profile/avatar.jpg" alt="灰白兔子" class="logo-img" />
+        <span>灰白兔子 <span class="logo-sub">｜ The Grey & White Bunny</span></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-label="網站選單" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="site-nav">
+        <li><a href="index.html">關於這隻兔</a></li>
+        <li><a href="timeline.html">時光軌跡</a></li>
+        <li><a href="gallery.html">回憶寫真</a></li>
+        <li><a href="game.html">互動專區</a></li>
+        <li><a href="stories.html" class="active" aria-current="page">說個故事</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container story-page">
+      <div class="section-header">
+        <h1 class="section-title">說個故事</h1>
+        <p class="section-subtitle">記錄相伴的每段回憶，也許會有你沒聽過的小比故事。</p>
+      </div>
+      <div id="story-list" class="story-list"></div>
+      <aside class="game-card gallery-card-placeholder game-card-placeholder story-pending">
+        <div class="placeholder-inner">
+          <div class="placeholder-icon-wrap" aria-hidden="true">
+            <span class="placeholder-icon">🐇</span>
+            <span class="placeholder-sparkle">✨</span>
+          </div>
+          <h2 class="placeholder-title">更多故事・整理中</h2>
+          <p class="placeholder-en">More Stories Coming Soon...</p>
+          <p class="placeholder-desc">和小比相伴的點滴，會慢慢寫下來 🌸</p>
+          <div class="placeholder-pill">Coming Soon</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-quote">“Small paws, endless love, forever home.”</div>
+      <p class="footer-text">灰白兔子 ｜ The Grey & White Bunny (2015.06.08 – 2025.12.27)</p>
+      <button id="back-to-top-btn" class="back-to-top">
+        <span>回到頂部 ⬆️</span>
+      </button>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/stories.js"></script>
+</body>
+</html>
+

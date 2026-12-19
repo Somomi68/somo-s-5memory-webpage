@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>互動專區 ｜ 灰白兔子 The Grey & White Bunny</title>
+  <meta name="description" content="灰白兔子互動專區：點擊遊戲卡片即可在網站內開啟全螢幕小遊戲，跟著小比一起漫遊回憶。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/images/profile/avatar.jpg" type="image/jpeg">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/profile/avatar.jpg" alt="灰白兔子" class="logo-img" />
+        <span>灰白兔子 <span class="logo-sub">｜ The Grey & White Bunny</span></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-label="網站選單" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="site-nav">
+        <li><a href="index.html">關於這隻兔</a></li>
+        <li><a href="timeline.html">時光軌跡</a></li>
+        <li><a href="gallery.html">回憶寫真</a></li>
+        <li><a href="game.html" class="active">互動專區</a></li>
+        <li><a href="stories.html">說個故事</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Interactive Games Hub Section -->
+  <main class="section">
+    <div class="container">
+      <div class="section-header" style="margin-top: 1rem;">
+        <span class="section-tag">Interactive Zone</span>
+        <h1 class="section-title">互動專區</h1>
+        <p class="section-subtitle">各種小比的小遊戲與互動體驗，點擊下方「進入遊戲」即可開啟全螢幕遊玩</p>
+      </div>
+
+      <div id="games-grid" class="games-grid">
+        <!-- Dynamically populated from data/games.json -->
+      </div>
+    </div>
+  </main>
+
+  <!-- In-Site Fullscreen Game Modal -->
+  <div id="game-fullscreen-modal" class="game-fullscreen-modal" aria-hidden="true">
+    <div class="game-fullscreen-topbar">
+      <div class="game-fullscreen-title-wrap">
+        <span class="game-fullscreen-badge">🎮</span>
+        <span id="game-fullscreen-title" class="game-fullscreen-title">小比的記憶花園</span>
+      </div>
+      <div id="game-fullscreen-hint" class="game-fullscreen-hint">
+        ⌨️ 電腦請用方向鍵 ↑ ↓ ← → ｜ 📱 手機可用右下角方向鍵
+      </div>
+      <div class="game-fullscreen-actions">
+        <button id="game-native-fullscreen-btn" class="game-bar-btn" type="button" title="切換瀏覽器全螢幕">
+          ⛶ 全螢幕
+        </button>
+        <button id="game-fullscreen-close-btn" class="game-bar-btn game-bar-close" type="button">
+          ✕ 返回互動專區
+        </button>
+      </div>
+    </div>
+    <div class="game-fullscreen-body">
+      <iframe
+        id="game-fullscreen-iframe"
+        src=""
+        title="互動小遊戲全螢幕視窗"
+        class="game-fullscreen-iframe"
+        allow="autoplay; fullscreen"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-quote">“Small paws, endless love, forever home.”</div>
+      <p class="footer-text">灰白兔子 ｜ The Grey & White Bunny (2015.06.08 – 2025.12.27)</p>
+      <button id="back-to-top-btn" class="back-to-top">
+        <span>回到頂部 ⬆️</span>
+      </button>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
